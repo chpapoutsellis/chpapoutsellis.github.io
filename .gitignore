@@ -9,3 +9,12 @@ _site
 Gemfile.lock
 vendor
 
+
+# LaTeX build files (CV)
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+assets/pdf/Papoutsellis_CV.tex
